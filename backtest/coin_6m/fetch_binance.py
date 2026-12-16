@@ -21,6 +21,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.join(HERE, "data")
 HOUR_MS = 3600_000
 
+# GPT 안2 누적 성적용 장기 시계열 (2025-01-01 부터, 지표 워밍업 400봉 포함)
+CUM_START = "2025-01-01T00:00:00"
+CUM_SYMBOL = "BTCUSDT"
+CUM_WARMUP_BARS = 400
+CUM_OUT = "BTCUSDT_60m_cum.csv"
+
 
 def get(params, retries=5):
     url = BASE + "?" + urllib.parse.urlencode(params)
@@ -36,8 +42,8 @@ def get(params, retries=5):
     raise RuntimeError(f"{url} -> {last}")
 
 
-def fetch_symbol(sym, start, end):
-    start_ms = int(start.timestamp() * 1000) - WARMUP_BARS * HOUR_MS
+def fetch_symbol(sym, start, end, out_name=None, warmup_bars=WARMUP_BARS):
+    start_ms = int(start.timestamp() * 1000) - warmup_bars * HOUR_MS
     end_ms = int(end.timestamp() * 1000)
     rows = {}
     cur = start_ms
@@ -57,7 +63,7 @@ def fetch_symbol(sym, start, end):
     series = [rows[k] for k in sorted(rows)]
     if not series:
         raise RuntimeError(f"{sym}: no candles returned")
-    path = os.path.join(OUT_DIR, f"{sym}_60m.csv")
+    path = os.path.join(OUT_DIR, out_name or f"{sym}_60m.csv")
     with open(path, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["ts_utc", "ts_kst", "open", "high", "low", "close", "volume", "value"])
@@ -82,6 +88,12 @@ def fetch_symbol(sym, start, end):
     }
 
 
+def fetch_cumulative(end):
+    """GPT 안2 누적 성적용 BTCUSDT 장기 시계열을 받아 data/BTCUSDT_60m_cum.csv 로 저장."""
+    start = parse_utc(CUM_START)
+    return fetch_symbol(CUM_SYMBOL, start, end, out_name=CUM_OUT, warmup_bars=CUM_WARMUP_BARS)
+
+
 def main(start=None, end=None):
     """창(start, end)의 바이낸스 데이터를 받아 CSV로 저장하고 리포트를 반환."""
     if start is None or end is None:
@@ -98,6 +110,17 @@ def main(start=None, end=None):
         except Exception as e:  # noqa: BLE001
             report["errors"][sym] = str(e)
             print(f"!! Binance {sym} 수집 실패: {e}", flush=True)
+    # GPT 안2 누적 성적용 장기 시계열 (실패해도 나머지는 계속)
+    try:
+        rep = fetch_cumulative(end)
+        report["cumulative"] = {k: rep[k] for k in ("symbol", "bars", "first_utc", "last_utc",
+                                                     "duplicates", "gap_count", "missing_bars",
+                                                     "ohlc_violations", "csv")}
+        print(json.dumps({"cumulative": report["cumulative"]}, ensure_ascii=False))
+    except Exception as e:  # noqa: BLE001
+        report["cumulative_error"] = str(e)
+        print(f"!! Binance 누적 시계열 수집 실패: {e}", flush=True)
+
     with open(os.path.join(OUT_DIR, "_fetch_report_binance.json"), "w", encoding="utf-8") as f:
         json.dump(report, f, ensure_ascii=False, indent=2)
     return report

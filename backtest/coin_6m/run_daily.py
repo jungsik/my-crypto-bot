@@ -58,6 +58,10 @@ def main():
         }
     results["meta"]["data_quality"] = quality
     results["meta"]["fetch_errors"] = fetch_errors
+    if bin_rep.get("cumulative"):
+        results["meta"]["cumulative_data"] = bin_rep["cumulative"]
+    elif bin_rep.get("cumulative_error"):
+        results["meta"]["cumulative_error"] = bin_rep["cumulative_error"][:300]
 
     backtest.write_results(results)
     md = gen_report.build_report(results)
