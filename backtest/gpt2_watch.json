@@ -17,11 +17,12 @@
     "window_days": 90,
     "stop_if_profit_factor_below": 1.0,
     "stop_if_mdd_above_pct": 20.0,
-    "text": "최근 90일 PF < 1.0 또는 MDD > 20.0% → 중단 권고"
+    "min_trades_for_pf": 10,
+    "text": "최근 90일 MDD > 20.0% → 즉시 중단 권고 · 거래 10회 이상에서 PF < 1.0 → 중단 권고 · 거래 10회 미만이면 PF 판정 보류"
   },
   "history": [
     {
-      "run_at_utc": "2026-12-16T15:42:22Z",
+      "run_at_utc": "2026-12-16T15:48:26Z",
       "window_utc": [
         "2026-06-19T15:00:00",
         "2026-12-16T14:00:00"
@@ -60,27 +61,29 @@
         "profit_factor": 1.18,
         "trades": 76
       },
-      "status": "WARN",
+      "status": "HOLD",
       "reasons": [
-        "90일 PF 0.72 < 1.0"
+        "⏸️ 판정 보류 (표본 5회 < 10회) — 90일 PF 0.72 < 1.0"
       ]
     }
   ],
-  "first_run_utc": "2026-12-16T15:42:22Z",
-  "last_run_utc": "2026-12-16T15:42:22Z",
+  "first_run_utc": "2026-12-16T15:48:26Z",
+  "last_run_utc": "2026-12-16T15:48:26Z",
   "runs_total": 1,
   "days_tracked": 1,
-  "warn_runs": 1,
-  "warn_streak": 1,
-  "last_warn_utc": "2026-12-16T15:42:22Z",
-  "status": "WARN",
+  "warn_runs": 0,
+  "warn_streak": 0,
+  "last_warn_utc": null,
+  "status": "HOLD",
   "recent_runs": [
     {
-      "run_at_utc": "2026-12-16T15:42:22Z",
-      "status": "WARN",
+      "run_at_utc": "2026-12-16T15:48:26Z",
+      "status": "HOLD",
       "d180_return_pct": 2.6,
       "d90_pf": 0.72,
       "d90_mdd_pct": 5.49
     }
-  ]
+  ],
+  "hold_runs": 1,
+  "warn_count": 0
 }
