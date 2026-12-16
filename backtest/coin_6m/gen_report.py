@@ -11,7 +11,7 @@ IN_JSON = os.path.join(OUT_DIR, "latest_results.json")
 OUT_MD = os.path.join(OUT_DIR, "latest_results.md")
 NAME = {"A": "A 추세추종 눌림목", "B": "B 변동성 돌파", "G2": "🎯 GPT 안2 (BTC 전용)"}
 EXCLUDED_MARKET = {"ETH/USDT", "ETH/KRW"}
-STATUS_ICON = {"OK": "✅", "WARN": "⛔", "UNKNOWN": "⚠️"}
+STATUS_ICON = {"OK": "✅", "WARN": "⛔", "HOLD": "⏸️", "UNKNOWN": "⚠️"}
 
 
 def _rng(vals, fmt="{:.2f}"):
@@ -39,7 +39,9 @@ def _g2_block(d, A):
     A(f"경고 기준: {g['warning_rule']['text']}")
     if g.get("reasons"):
         A("")
-        A("**경고 사유**: " + " · ".join(g["reasons"]))
+        reason_label = {"WARN": "**경고 사유**: ", "HOLD": "**판정**: ", "UNKNOWN": "**사유**: "}.get(
+            status, "**사유**: ")
+        A(reason_label + " · ".join(g["reasons"]))
     p = g["params"]
     A("")
     A(f"- 전략: {p['entry']} / 손절 {abs(p['stop_loss_pct'])}% / 익절 +{p['take_profit_pct']}% / "
@@ -90,7 +92,8 @@ def _g2_block(d, A):
         A("")
         A("### 누적 감시 이력 (`backtest/gpt2_watch.json`)\n")
         A(f"- 감시 시작: {w.get('first_run_utc') or '-'} · 기록 {w.get('days_tracked', 0)}일/{w.get('runs_total', 0)}회 · "
-          f"경고 {w.get('warn_runs', 0)}회 · 연속 경고 {w.get('warn_streak', 0)}회")
+          f"경고 {w.get('warn_runs', 0)}회 · 연속 경고 {w.get('warn_streak', 0)}회 · "
+          f"판정 보류 {w.get('hold_runs', 0)}회")
         A(f"- 마지막 경고: {w.get('last_warn_utc') or '없음'}")
         runs = w.get("recent_runs") or []
         if runs:

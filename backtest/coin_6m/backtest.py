@@ -51,8 +51,9 @@ G2_SL = 0.025          # 손절 2.5%
 G2_TP = 0.04           # 익절 4.0%
 G2_TRAIL = 0.025       # 트레일링 스톱 2.5%
 G2_RECENT_DAYS = 90    # 경고 판정에 쓰는 최근 구간
-G2_WARN_PF = 1.0       # 90일 PF 가 이 값 미만이면 중단 권고
-G2_WARN_MDD = 20.0     # 90일 MDD 가 이 값 초과면 중단 권고
+G2_WARN_PF = 1.0       # 90일 PF 가 이 값 미만이면 중단 권고 (거래 G2_WARN_MIN_TRADES 회 이상일 때만)
+G2_WARN_MDD = 20.0     # 90일 MDD 가 이 값 초과면 즉시 중단 권고
+G2_WARN_MIN_TRADES = 10  # 90일 표본 거래가 이 값 미만이면 PF 판정은 '보류' (경고 누적 카운트 제외)
 G2_CUM_START = "2025-01-01T00:00:00"   # 누적 성적의 시작 (OOS 검증과 같은 기준)
 G2_CUM_CSV = "data/BTCUSDT_60m_cum.csv"
 WARMUP_BARS = 300      # 180일 CSV 앞에 붙는 지표 워밍업 봉 수 (fetch_binance 와 동일)
@@ -374,6 +375,18 @@ def buy_and_hold(rows):
 
 
 # ---------------------------------------------------------------- GPT 안2 모의 감시
+def _g2_warning_rule():
+    return {
+        "window_days": G2_RECENT_DAYS,
+        "stop_if_profit_factor_below": G2_WARN_PF,
+        "stop_if_mdd_above_pct": G2_WARN_MDD,
+        "min_trades_for_pf": G2_WARN_MIN_TRADES,
+        "text": (f"최근 {G2_RECENT_DAYS}일 MDD > {G2_WARN_MDD}% → 즉시 중단 권고 · "
+                 f"거래 {G2_WARN_MIN_TRADES}회 이상에서 PF < {G2_WARN_PF} → 중단 권고 · "
+                 f"거래 {G2_WARN_MIN_TRADES}회 미만이면 PF 판정 보류"),
+    }
+
+
 def _g2_params():
     return {
         "entry": f"종가 > EMA(200) and RSI(14) <= {G2_RSI_MAX}",
@@ -397,18 +410,31 @@ def _g2_summary(res):
 
 
 def _g2_warning(recent):
-    """최근 90일 성적 → 경고 판정."""
+    """최근 90일 성적 → 경고 판정.
+
+    - 90일 MDD > 20%: 표본 수와 무관하게 즉시 중단 권고(WARN)
+    - 90일 거래 >= 10회에서 PF < 1.0: 중단 권고(WARN)
+    - 90일 거래 < 10회: PF 판정은 보류(HOLD) — 경고 누적 카운트(warn_runs·warn_streak)에 넣지 않는다
+    """
     if not recent:
         return "UNKNOWN", ["90일 구간 데이터 없음"]
-    if recent["trades"] == 0:
-        return "OK", ["90일 구간 거래 0회 (판정 보류)"]
-    reasons = []
+    trades = recent["trades"]
     pf = recent["profit_factor"]
-    if isinstance(pf, (int, float)) and pf < G2_WARN_PF:
-        reasons.append(f"90일 PF {pf} < {G2_WARN_PF}")
+    reasons = []
     if recent["mdd_pct"] > G2_WARN_MDD:
         reasons.append(f"90일 MDD {recent['mdd_pct']}% > {G2_WARN_MDD}%")
-    return ("WARN" if reasons else "OK"), reasons
+    if trades >= G2_WARN_MIN_TRADES:
+        if isinstance(pf, (int, float)) and pf < G2_WARN_PF:
+            reasons.append(f"90일 PF {pf} < {G2_WARN_PF}")
+        return ("WARN" if reasons else "OK"), reasons
+    # 표본 10회 미만: PF 로 중단 권고를 내지 않고 판정 보류로 표시
+    pending = f"⏸️ 판정 보류 (표본 {trades}회 < {G2_WARN_MIN_TRADES}회)"
+    if trades > 0 and isinstance(pf, (int, float)) and pf < G2_WARN_PF:
+        pending += f" — 90일 PF {pf} < {G2_WARN_PF}"
+    if reasons:
+        reasons.append(pending)
+        return "WARN", reasons
+    return "HOLD", [pending]
 
 
 def _load_watch():
@@ -452,17 +478,14 @@ def update_watch(block):
         del hist[: len(hist) - WATCH_MAX_RUNS]
     w["strategy"] = f"{G2_NAME} — BTC/USDT 전용 모의 감시"
     w["params"] = _g2_params()
-    w["warning_rule"] = {
-        "window_days": G2_RECENT_DAYS,
-        "stop_if_profit_factor_below": G2_WARN_PF,
-        "stop_if_mdd_above_pct": G2_WARN_MDD,
-        "text": f"최근 {G2_RECENT_DAYS}일 PF < {G2_WARN_PF} 또는 MDD > {G2_WARN_MDD}% → 중단 권고",
-    }
+    w["warning_rule"] = _g2_warning_rule()
     w["first_run_utc"] = hist[0]["run_at_utc"] if hist else None
     w["last_run_utc"] = hist[-1]["run_at_utc"] if hist else None
     w["runs_total"] = len(hist)
     w["days_tracked"] = len({h["run_at_utc"][:10] for h in hist})
     w["warn_runs"] = sum(1 for h in hist if h["status"] == "WARN")
+    w["hold_runs"] = sum(1 for h in hist if h["status"] == "HOLD")
+    w["warn_count"] = sum(1 for h in hist if h["status"] == "WARN")
     streak = 0
     for h in reversed(hist):
         if h["status"] == "WARN":
@@ -492,12 +515,7 @@ def build_gpt2(start, end, skipped):
         "name": G2_NAME,
         "market": "Binance BTC/USDT",
         "params": _g2_params(),
-        "warning_rule": {
-            "window_days": G2_RECENT_DAYS,
-            "stop_if_profit_factor_below": G2_WARN_PF,
-            "stop_if_mdd_above_pct": G2_WARN_MDD,
-            "text": f"최근 {G2_RECENT_DAYS}일 PF < {G2_WARN_PF} 또는 MDD > {G2_WARN_MDD}% → 중단 권고",
-        },
+        "warning_rule": _g2_warning_rule(),
         "run_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "window_utc": [iso(start), iso(end)],
         "latest_180d": None,
@@ -551,8 +569,12 @@ def build_gpt2(start, end, skipped):
     block["status_text"] = {
         "OK": "정상 — 계속 모의 감시",
         "WARN": "중단 권고 — 90일 기준 초과",
+        "HOLD": "판정 보류 — 90일 표본 부족",
         "UNKNOWN": "판정 불가 — 데이터 부족",
     }.get(status, status)
+    if status == "HOLD" and block.get("recent_90d"):
+        block["status_text"] = (f"판정 보류 — 90일 표본 {block['recent_90d']['trades']}회 "
+                                f"(< {G2_WARN_MIN_TRADES}회)")
     block["reasons"] = reasons
     block["watch"] = update_watch(block)
     return block
