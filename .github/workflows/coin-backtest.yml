@@ -30,7 +30,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: 최근 180일 데이터 수집 및 백테스트 실행
+      - name: 최근 180일 데이터 수집 및 백테스트 실행 (GPT 안2 BTC 전용 모의 감시)
         run: python backtest/coin_6m/run_daily.py
 
       - name: Job Summary에 결과 남기기
@@ -40,7 +40,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add backtest/latest_results.json backtest/latest_results.md
+          git add backtest/latest_results.json backtest/latest_results.md backtest/gpt2_watch.json
           if git diff --staged --quiet; then
             echo "변경 없음 - 커밋 생략"
           else
