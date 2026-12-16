@@ -1,0 +1,23 @@
+{
+  "scheme": "gpt2-paper-watch-v1",
+  "strategy": "GPT 안2 — BTC/USDT 전용 모의 감시",
+  "params": {
+    "entry": "종가 > EMA(200) and RSI(14) <= 40",
+    "stop_loss_pct": -2.5,
+    "take_profit_pct": 4.0,
+    "trailing_stop_pct": 2.5,
+    "max_positions": 1,
+    "sizing": "전액 복리",
+    "leverage": "없음",
+    "market": "Binance BTC/USDT",
+    "later_entry": "신호 캔들 종가 판정 → 다음 캔들 시가 진입",
+    "trailing_rule": "직전 캔들까지의 최고가 ∓ 트레일% (손절선 = max(고정손절, 트레일선))"
+  },
+  "warning_rule": {
+    "window_days": 90,
+    "stop_if_profit_factor_below": 1.0,
+    "stop_if_mdd_above_pct": 20.0,
+    "text": "최근 90일 PF < 1.0 또는 MDD > 20.0% → 중단 권고"
+  },
+  "history": []
+}
