@@ -245,12 +245,57 @@
       "reasons": [
         "⏸️ 판정 보류 (표본 4회 < 10회) — 90일 PF 0.09 < 1.0"
       ]
+    },
+    {
+      "run_at_utc": "2026-12-21T04:43:12Z",
+      "window_utc": [
+        "2026-06-24T04:00:00",
+        "2026-12-21T03:00:00"
+      ],
+      "d180": {
+        "trades": 16,
+        "win_rate": 43.75,
+        "total_return_pct": 2.6,
+        "mdd_pct": 5.95,
+        "profit_factor": 1.18,
+        "avg_hold_hours": 48.3,
+        "exposure_pct": 17.9,
+        "best_trade_pct": 3.84,
+        "worst_trade_pct": -2.53,
+        "bars": 4320,
+        "first_ts": "2026-06-24T04:00:00+00:00",
+        "last_ts": "2026-12-21T03:00:00+00:00"
+      },
+      "d90": {
+        "trades": 4,
+        "win_rate": 25.0,
+        "total_return_pct": -5.33,
+        "mdd_pct": 5.49,
+        "profit_factor": 0.09,
+        "avg_hold_hours": 56.5,
+        "exposure_pct": 10.5,
+        "best_trade_pct": 0.52,
+        "worst_trade_pct": -2.53,
+        "bars": 2160,
+        "first_ts": "2026-09-22T04:00:00+00:00",
+        "last_ts": "2026-12-21T03:00:00+00:00"
+      },
+      "cum": {
+        "total_return_pct": 13.77,
+        "mdd_pct": 18.67,
+        "profit_factor": 1.18,
+        "trades": 76
+      },
+      "status": "HOLD",
+      "reasons": [
+        "⏸️ 판정 보류 (표본 4회 < 10회) — 90일 PF 0.09 < 1.0"
+      ]
     }
   ],
   "first_run_utc": "2026-12-16T15:48:26Z",
-  "last_run_utc": "2026-12-20T04:12:08Z",
-  "runs_total": 5,
-  "days_tracked": 5,
+  "last_run_utc": "2026-12-21T04:43:12Z",
+  "runs_total": 6,
+  "days_tracked": 6,
   "warn_runs": 0,
   "warn_streak": 0,
   "last_warn_utc": null,
@@ -290,8 +335,15 @@
       "d180_return_pct": 2.6,
       "d90_pf": 0.09,
       "d90_mdd_pct": 5.49
+    },
+    {
+      "run_at_utc": "2026-12-21T04:43:12Z",
+      "status": "HOLD",
+      "d180_return_pct": 2.6,
+      "d90_pf": 0.09,
+      "d90_mdd_pct": 5.49
     }
   ],
-  "hold_runs": 5,
+  "hold_runs": 6,
   "warn_count": 0
 }
