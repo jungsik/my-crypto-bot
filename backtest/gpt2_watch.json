@@ -515,24 +515,62 @@
       "reasons": [
         "⏸️ 판정 보류 (표본 3회 < 10회) — 90일 PF 0.18 < 1.0"
       ]
+    },
+    {
+      "run_at_utc": "2026-12-27T04:55:39Z",
+      "window_utc": [
+        "2026-06-30T04:00:00",
+        "2026-12-27T03:00:00"
+      ],
+      "d180": {
+        "trades": 17,
+        "win_rate": 47.06,
+        "total_return_pct": 3.12,
+        "mdd_pct": 6.34,
+        "profit_factor": 1.21,
+        "avg_hold_hours": 46.6,
+        "exposure_pct": 18.4,
+        "best_trade_pct": 3.84,
+        "worst_trade_pct": -2.53,
+        "bars": 4320,
+        "first_ts": "2026-06-30T04:00:00+00:00",
+        "last_ts": "2026-12-27T03:00:00+00:00"
+      },
+      "d90": {
+        "trades": 3,
+        "win_rate": 66.67,
+        "total_return_pct": -1.53,
+        "mdd_pct": 4.98,
+        "profit_factor": 0.4,
+        "avg_hold_hours": 45.0,
+        "exposure_pct": 6.2,
+        "best_trade_pct": 0.52,
+        "worst_trade_pct": -2.53,
+        "bars": 2160,
+        "first_ts": "2026-09-28T04:00:00+00:00",
+        "last_ts": "2026-12-27T03:00:00+00:00"
+      },
+      "cum": {
+        "total_return_pct": 14.35,
+        "mdd_pct": 18.67,
+        "profit_factor": 1.18,
+        "trades": 77
+      },
+      "status": "HOLD",
+      "reasons": [
+        "⏸️ 판정 보류 (표본 3회 < 10회) — 90일 PF 0.4 < 1.0"
+      ]
     }
   ],
   "first_run_utc": "2026-12-16T15:48:26Z",
-  "last_run_utc": "2026-12-26T05:07:46Z",
-  "runs_total": 11,
-  "days_tracked": 11,
+  "last_run_utc": "2026-12-27T04:55:39Z",
+  "runs_total": 12,
+  "days_tracked": 12,
   "warn_runs": 0,
   "warn_streak": 0,
   "last_warn_utc": null,
   "status": "HOLD",
   "recent_runs": [
-    {
-      "run_at_utc": "2026-12-20T04:12:08Z",
-      "status": "HOLD",
-      "d180_return_pct": 2.6,
-      "d90_pf": 0.09,
-      "d90_mdd_pct": 5.49
-    },
     {
       "run_at_utc": "2026-12-21T04:43:12Z",
       "status": "HOLD",
@@ -574,8 +612,15 @@
       "d180_return_pct": 2.6,
       "d90_pf": 0.18,
       "d90_mdd_pct": 4.59
+    },
+    {
+      "run_at_utc": "2026-12-27T04:55:39Z",
+      "status": "HOLD",
+      "d180_return_pct": 3.12,
+      "d90_pf": 0.4,
+      "d90_mdd_pct": 4.98
     }
   ],
-  "hold_runs": 11,
+  "hold_runs": 12,
   "warn_count": 0
 }
