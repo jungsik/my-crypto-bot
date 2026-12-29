@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-28T05:24:11Z",
+    "generated_at_utc": "2026-12-29T06:28:12Z",
     "timeframe": "1h",
     "window_utc": [
-      "2026-07-01T05:00:00",
-      "2026-12-28T04:00:00"
+      "2026-07-02T06:00:00",
+      "2026-12-29T05:00:00"
     ],
     "window_days": 180,
     "bars_expected": 4320,
@@ -31,8 +31,8 @@
       "Binance": {
         "BTCUSDT": {
           "bars": 4620,
-          "first_utc": "2026-06-18T17:00:00+00:00",
-          "last_utc": "2026-12-28T04:00:00+00:00",
+          "first_utc": "2026-06-19T18:00:00+00:00",
+          "last_utc": "2026-12-29T05:00:00+00:00",
           "duplicates": 0,
           "gap_count": 0,
           "missing_bars": 0,
@@ -40,8 +40,8 @@
         },
         "ETHUSDT": {
           "bars": 4620,
-          "first_utc": "2026-06-18T17:00:00+00:00",
-          "last_utc": "2026-12-28T04:00:00+00:00",
+          "first_utc": "2026-06-19T18:00:00+00:00",
+          "last_utc": "2026-12-29T05:00:00+00:00",
           "duplicates": 0,
           "gap_count": 0,
           "missing_bars": 0,
@@ -51,8 +51,8 @@
       "Upbit": {
         "KRW-BTC": {
           "bars": 4608,
-          "first_utc": "2026-06-18T17:00:00",
-          "last_utc": "2026-12-28T04:00:00",
+          "first_utc": "2026-06-19T18:00:00",
+          "last_utc": "2026-12-29T05:00:00",
           "duplicates": 0,
           "gap_count": 3,
           "missing_bars": 12,
@@ -60,8 +60,8 @@
         },
         "KRW-ETH": {
           "bars": 4609,
-          "first_utc": "2026-06-18T17:00:00",
-          "last_utc": "2026-12-28T04:00:00",
+          "first_utc": "2026-06-19T18:00:00",
+          "last_utc": "2026-12-29T05:00:00",
           "duplicates": 0,
           "gap_count": 3,
           "missing_bars": 11,
@@ -72,9 +72,9 @@
     "fetch_errors": [],
     "cumulative_data": {
       "symbol": "BTCUSDT",
-      "bars": 17829,
+      "bars": 17854,
       "first_utc": "2024-12-15T08:00:00+00:00",
-      "last_utc": "2026-12-28T04:00:00+00:00",
+      "last_utc": "2026-12-29T05:00:00+00:00",
       "duplicates": 0,
       "gap_count": 0,
       "missing_bars": 0,
@@ -89,43 +89,43 @@
           "label": "BTC/USDT",
           "symbol": "BTCUSDT",
           "bars": 4320,
-          "first": "2026-07-01T05:00:00+00:00",
-          "last": "2026-12-28T04:00:00+00:00",
+          "first": "2026-07-02T06:00:00+00:00",
+          "last": "2026-12-29T05:00:00+00:00",
           "buy_and_hold": {
             "strategy": "B&H",
             "trades": 1,
-            "total_return_pct": -18.65,
+            "total_return_pct": -19.06,
             "mdd_pct": 52.59,
-            "final_equity": 813485.26,
-            "first_price": 59339.99,
-            "last_price": 48344.67
+            "final_equity": 809386.82,
+            "first_price": 60504.54,
+            "last_price": 49045.09
           },
           "strategies": {
             "A": {
               "strategy": "A",
               "trades": 5,
-              "wins": 2,
-              "losses": 3,
-              "win_rate": 40.0,
-              "total_return_pct": 3.92,
-              "mdd_pct": 10.98,
-              "profit_factor": 1.48,
-              "avg_trade_pct": 0.857,
-              "avg_hold_hours": 346.8,
+              "wins": 3,
+              "losses": 2,
+              "win_rate": 60.0,
+              "total_return_pct": 5.43,
+              "mdd_pct": 11.6,
+              "profit_factor": 1.78,
+              "avg_trade_pct": 1.144,
+              "avg_hold_hours": 351.8,
               "best_trade_pct": 5.84,
               "worst_trade_pct": -3.15,
-              "final_equity": 1039247.97,
-              "exposure_pct": 40.1,
+              "final_equity": 1054304.65,
+              "exposure_pct": 40.7,
               "bars": 4320,
-              "first_ts": "2026-07-01T05:00:00+00:00",
-              "last_ts": "2026-12-28T04:00:00+00:00",
+              "first_ts": "2026-07-02T06:00:00+00:00",
+              "last_ts": "2026-12-29T05:00:00+00:00",
               "monthly_return_pct": {
                 "2026-07": -0.98,
                 "2026-08": 13.32,
                 "2026-09": -4.49,
                 "2026-10": -1.94,
                 "2026-11": 0.0,
-                "2026-12": -1.11
+                "2026-12": 0.33
               },
               "trade_list": [
                 {
@@ -170,72 +170,82 @@
                 },
                 {
                   "entry_ts": "2026-12-28T02:00:00+00:00",
-                  "exit_ts": "2026-12-28T04:00:00+00:00",
+                  "exit_ts": "2026-12-29T05:00:00+00:00",
                   "entry_price": 48812.09,
-                  "exit_price": 48344.67,
-                  "return_pct": -1.106,
-                  "pnl": -11623.08,
+                  "exit_price": 49045.09,
+                  "return_pct": 0.3267,
+                  "pnl": 3433.59,
                   "reason": "EOD",
-                  "hold_hours": 2
+                  "hold_hours": 27
                 }
               ]
             },
             "B": {
               "strategy": "B",
-              "trades": 27,
+              "trades": 28,
               "wins": 9,
-              "losses": 18,
-              "win_rate": 33.33,
-              "total_return_pct": -11.07,
+              "losses": 19,
+              "win_rate": 32.14,
+              "total_return_pct": -12.62,
               "mdd_pct": 29.35,
-              "profit_factor": 0.81,
-              "avg_trade_pct": -0.352,
-              "avg_hold_hours": 105.1,
+              "profit_factor": 0.79,
+              "avg_trade_pct": -0.4,
+              "avg_hold_hours": 99.0,
               "best_trade_pct": 5.84,
               "worst_trade_pct": -3.15,
-              "final_equity": 889297.55,
-              "exposure_pct": 65.7,
+              "final_equity": 873804.6,
+              "exposure_pct": 64.2,
               "bars": 4320,
-              "first_ts": "2026-07-01T05:00:00+00:00",
-              "last_ts": "2026-12-28T04:00:00+00:00",
+              "first_ts": "2026-07-02T06:00:00+00:00",
+              "last_ts": "2026-12-29T05:00:00+00:00",
               "monthly_return_pct": {
-                "2026-07": -0.71,
+                "2026-07": -3.84,
                 "2026-08": 14.37,
                 "2026-09": -3.74,
                 "2026-10": -11.72,
                 "2026-11": -6.86,
-                "2026-12": -1.05
+                "2026-12": 0.39
               },
               "trade_list": [
                 {
-                  "entry_ts": "2026-07-02T10:00:00+00:00",
-                  "exit_ts": "2026-07-14T15:00:00+00:00",
-                  "entry_price": 61184.0,
-                  "exit_price": 64855.04,
+                  "entry_ts": "2026-07-03T21:00:00+00:00",
+                  "exit_ts": "2026-07-21T12:00:00+00:00",
+                  "entry_price": 62776.91,
+                  "exit_price": 66543.52,
                   "return_pct": 5.8411,
                   "pnl": 58411.19,
                   "reason": "TP",
-                  "hold_hours": 293
+                  "hold_hours": 423
                 },
                 {
-                  "entry_ts": "2026-07-14T16:00:00+00:00",
-                  "exit_ts": "2026-07-17T06:00:00+00:00",
-                  "entry_price": 64744.0,
-                  "exit_price": 62801.68,
+                  "entry_ts": "2026-07-21T14:00:00+00:00",
+                  "exit_ts": "2026-07-23T15:00:00+00:00",
+                  "entry_price": 66786.0,
+                  "exit_price": 64782.42,
                   "return_pct": -3.1454,
                   "pnl": -33291.17,
                   "reason": "SL",
-                  "hold_hours": 62
+                  "hold_hours": 49
                 },
                 {
-                  "entry_ts": "2026-07-18T18:00:00+00:00",
-                  "exit_ts": "2026-07-31T14:00:00+00:00",
-                  "entry_price": 64480.28,
-                  "exit_price": 62545.87,
+                  "entry_ts": "2026-07-26T15:00:00+00:00",
+                  "exit_ts": "2026-07-28T13:00:00+00:00",
+                  "entry_price": 64713.0,
+                  "exit_price": 62771.61,
                   "return_pct": -3.1454,
                   "pnl": -32244.03,
                   "reason": "SL",
-                  "hold_hours": 308
+                  "hold_hours": 46
+                },
+                {
+                  "entry_ts": "2026-07-29T07:00:00+00:00",
+                  "exit_ts": "2026-07-31T14:00:00+00:00",
+                  "entry_price": 64435.63,
+                  "exit_price": 62502.56,
+                  "return_pct": -3.1454,
+                  "pnl": -31229.83,
+                  "reason": "SL",
+                  "hold_hours": 55
                 },
                 {
                   "entry_ts": "2026-08-02T03:00:00+00:00",
@@ -243,7 +253,7 @@
                   "entry_price": 63451.58,
                   "exit_price": 67258.67,
                   "return_pct": 5.8411,
-                  "pnl": 57995.07,
+                  "pnl": 56170.9,
                   "reason": "TP",
                   "hold_hours": 420
                 },
@@ -253,7 +263,7 @@
                   "entry_price": 68554.0,
                   "exit_price": 72667.24,
                   "return_pct": 5.8411,
-                  "pnl": 61382.63,
+                  "pnl": 59451.91,
                   "reason": "TP",
                   "hold_hours": 23
                 },
@@ -263,7 +273,7 @@
                   "entry_price": 75129.23,
                   "exit_price": 79636.98,
                   "return_pct": 5.8411,
-                  "pnl": 64968.06,
+                  "pnl": 62924.56,
                   "reason": "TP",
                   "hold_hours": 84
                 },
@@ -273,7 +283,7 @@
                   "entry_price": 79510.93,
                   "exit_price": 77125.6,
                   "return_pct": -3.1454,
-                  "pnl": -37028.23,
+                  "pnl": -35863.54,
                   "reason": "SL",
                   "hold_hours": 97
                 },
@@ -283,7 +293,7 @@
                   "entry_price": 78785.06,
                   "exit_price": 76421.51,
                   "return_pct": -3.1454,
-                  "pnl": -35863.54,
+                  "pnl": -34735.5,
                   "reason": "SL",
                   "hold_hours": 53
                 },
@@ -293,7 +303,7 @@
                   "entry_price": 78652.37,
                   "exit_price": 76292.8,
                   "return_pct": -3.1454,
-                  "pnl": -34735.5,
+                  "pnl": -33642.93,
                   "reason": "SL",
                   "hold_hours": 191
                 },
@@ -303,7 +313,7 @@
                   "entry_price": 78032.98,
                   "exit_price": 75691.99,
                   "return_pct": -3.1454,
-                  "pnl": -33642.93,
+                  "pnl": -32584.73,
                   "reason": "SL",
                   "hold_hours": 97
                 },
@@ -313,7 +323,7 @@
                   "entry_price": 77383.47,
                   "exit_price": 82026.48,
                   "return_pct": 5.8411,
-                  "pnl": 60511.16,
+                  "pnl": 58607.85,
                   "reason": "TP",
                   "hold_hours": 69
                 },
@@ -323,7 +333,7 @@
                   "entry_price": 83760.0,
                   "exit_price": 81247.2,
                   "return_pct": -3.1454,
-                  "pnl": -34488.04,
+                  "pnl": -33403.26,
                   "reason": "SL",
                   "hold_hours": 414
                 },
@@ -333,7 +343,7 @@
                   "entry_price": 83908.89,
                   "exit_price": 81391.62,
                   "return_pct": -3.1454,
-                  "pnl": -33403.26,
+                  "pnl": -32352.59,
                   "reason": "SL",
                   "hold_hours": 32
                 },
@@ -343,7 +353,7 @@
                   "entry_price": 82640.74,
                   "exit_price": 80161.52,
                   "return_pct": -3.1454,
-                  "pnl": -32352.59,
+                  "pnl": -31334.98,
                   "reason": "SL",
                   "hold_hours": 194
                 },
@@ -353,7 +363,7 @@
                   "entry_price": 80562.27,
                   "exit_price": 78145.4,
                   "return_pct": -3.1454,
-                  "pnl": -31334.98,
+                  "pnl": -30349.37,
                   "reason": "SL",
                   "hold_hours": 55
                 },
@@ -363,7 +373,7 @@
                   "entry_price": 78035.61,
                   "exit_price": 75694.54,
                   "return_pct": -3.1454,
-                  "pnl": -30349.37,
+                  "pnl": -29394.76,
                   "reason": "SL",
                   "hold_hours": 104
                 },
@@ -373,7 +383,7 @@
                   "entry_price": 60558.42,
                   "exit_price": 64191.93,
                   "return_pct": 5.8411,
-                  "pnl": 54587.27,
+                  "pnl": 52870.29,
                   "reason": "TP",
                   "hold_hours": 48
                 },
@@ -383,7 +393,7 @@
                   "entry_price": 62892.41,
                   "exit_price": 61005.64,
                   "return_pct": -3.1454,
-                  "pnl": -31111.75,
+                  "pnl": -30133.16,
                   "reason": "SL",
                   "hold_hours": 4
                 },
@@ -393,7 +403,7 @@
                   "entry_price": 61319.45,
                   "exit_price": 59479.87,
                   "return_pct": -3.1454,
-                  "pnl": -30133.16,
+                  "pnl": -29185.35,
                   "reason": "SL",
                   "hold_hours": 11
                 },
@@ -403,7 +413,7 @@
                   "entry_price": 60635.26,
                   "exit_price": 58816.2,
                   "return_pct": -3.1454,
-                  "pnl": -29185.35,
+                  "pnl": -28267.36,
                   "reason": "SL",
                   "hold_hours": 4
                 },
@@ -413,7 +423,7 @@
                   "entry_price": 46491.0,
                   "exit_price": 49280.46,
                   "return_pct": 5.8411,
-                  "pnl": 52493.64,
+                  "pnl": 50842.51,
                   "reason": "TP",
                   "hold_hours": 71
                 },
@@ -423,7 +433,7 @@
                   "entry_price": 49619.82,
                   "exit_price": 48131.23,
                   "return_pct": -3.1454,
-                  "pnl": -29918.49,
+                  "pnl": -28977.44,
                   "reason": "SL",
                   "hold_hours": 19
                 },
@@ -433,7 +443,7 @@
                   "entry_price": 48437.21,
                   "exit_price": 46984.09,
                   "return_pct": -3.1454,
-                  "pnl": -28977.44,
+                  "pnl": -28065.98,
                   "reason": "SL",
                   "hold_hours": 26
                 },
@@ -443,7 +453,7 @@
                   "entry_price": 47022.05,
                   "exit_price": 45611.39,
                   "return_pct": -3.1454,
-                  "pnl": -28065.98,
+                  "pnl": -27183.2,
                   "reason": "SL",
                   "hold_hours": 48
                 },
@@ -453,7 +463,7 @@
                   "entry_price": 45854.99,
                   "exit_price": 48606.29,
                   "return_pct": 5.8411,
-                  "pnl": 50480.31,
+                  "pnl": 48892.51,
                   "reason": "TP",
                   "hold_hours": 18
                 },
@@ -463,19 +473,19 @@
                   "entry_price": 48754.86,
                   "exit_price": 47292.21,
                   "return_pct": -3.1454,
-                  "pnl": -28771.0,
+                  "pnl": -27866.04,
                   "reason": "SL",
                   "hold_hours": 2
                 },
                 {
                   "entry_ts": "2026-12-24T09:00:00+00:00",
-                  "exit_ts": "2026-12-28T04:00:00+00:00",
+                  "exit_ts": "2026-12-29T05:00:00+00:00",
                   "entry_price": 48089.55,
-                  "exit_price": 48344.67,
-                  "return_pct": 0.3798,
-                  "pnl": 3365.02,
+                  "exit_price": 49045.09,
+                  "return_pct": 1.8341,
+                  "pnl": 15738.1,
                   "reason": "EOD",
-                  "hold_hours": 91
+                  "hold_hours": 116
                 }
               ]
             }
@@ -485,43 +495,43 @@
           "label": "ETH/USDT",
           "symbol": "ETHUSDT",
           "bars": 4320,
-          "first": "2026-07-01T05:00:00+00:00",
-          "last": "2026-12-28T04:00:00+00:00",
+          "first": "2026-07-02T06:00:00+00:00",
+          "last": "2026-12-29T05:00:00+00:00",
           "buy_and_hold": {
             "strategy": "B&H",
             "trades": 1,
-            "total_return_pct": -2.71,
+            "total_return_pct": -3.14,
             "mdd_pct": 53.97,
-            "final_equity": 972922.86,
-            "first_price": 1599.35,
-            "last_price": 1558.38
+            "final_equity": 968635.29,
+            "first_price": 1626.51,
+            "last_price": 1577.86
           },
           "strategies": {
             "A": {
               "strategy": "A",
               "trades": 10,
-              "wins": 2,
-              "losses": 8,
-              "win_rate": 20.0,
-              "total_return_pct": -10.61,
-              "mdd_pct": 12.94,
-              "profit_factor": 0.51,
-              "avg_trade_pct": -1.054,
-              "avg_hold_hours": 82.0,
+              "wins": 3,
+              "losses": 7,
+              "win_rate": 30.0,
+              "total_return_pct": -9.5,
+              "mdd_pct": 14.58,
+              "profit_factor": 0.56,
+              "avg_trade_pct": -0.929,
+              "avg_hold_hours": 84.5,
               "best_trade_pct": 5.84,
               "worst_trade_pct": -3.15,
-              "final_equity": 893868.8,
-              "exposure_pct": 19.0,
+              "final_equity": 905042.3,
+              "exposure_pct": 19.6,
               "bars": 4320,
-              "first_ts": "2026-07-01T05:00:00+00:00",
-              "last_ts": "2026-12-28T04:00:00+00:00",
+              "first_ts": "2026-07-02T06:00:00+00:00",
+              "last_ts": "2026-12-29T05:00:00+00:00",
               "monthly_return_pct": {
                 "2026-07": -5.13,
                 "2026-08": 5.59,
                 "2026-09": -1.38,
                 "2026-10": -3.35,
                 "2026-11": -3.15,
-                "2026-12": -3.34
+                "2026-12": -2.13
               },
               "trade_list": [
                 {
@@ -616,13 +626,13 @@
                 },
                 {
                   "entry_ts": "2026-12-28T03:00:00+00:00",
-                  "exit_ts": "2026-12-28T04:00:00+00:00",
+                  "exit_ts": "2026-12-29T05:00:00+00:00",
                   "entry_price": 1559.19,
-                  "exit_price": 1558.38,
-                  "return_pct": -0.2018,
-                  "pnl": -1807.11,
+                  "exit_price": 1577.86,
+                  "return_pct": 1.0457,
+                  "pnl": 9366.39,
                   "reason": "EOD",
-                  "hold_hours": 1
+                  "hold_hours": 26
                 }
               ]
             },
@@ -632,44 +642,34 @@
               "wins": 12,
               "losses": 24,
               "win_rate": 33.33,
-              "total_return_pct": -7.33,
+              "total_return_pct": -13.24,
               "mdd_pct": 33.91,
-              "profit_factor": 0.91,
-              "avg_trade_pct": -0.124,
-              "avg_hold_hours": 67.0,
+              "profit_factor": 0.83,
+              "avg_trade_pct": -0.311,
+              "avg_hold_hours": 66.5,
               "best_trade_pct": 5.84,
               "worst_trade_pct": -3.15,
-              "final_equity": 926693.39,
-              "exposure_pct": 55.8,
+              "final_equity": 867576.2,
+              "exposure_pct": 55.4,
               "bars": 4320,
-              "first_ts": "2026-07-01T05:00:00+00:00",
-              "last_ts": "2026-12-28T04:00:00+00:00",
+              "first_ts": "2026-07-02T06:00:00+00:00",
+              "last_ts": "2026-12-29T05:00:00+00:00",
               "monthly_return_pct": {
-                "2026-07": 11.23,
+                "2026-07": 5.09,
                 "2026-08": 11.42,
                 "2026-09": -2.42,
                 "2026-10": -14.05,
                 "2026-11": -4.52,
-                "2026-12": -6.63
+                "2026-12": -7.48
               },
               "trade_list": [
-                {
-                  "entry_ts": "2026-07-02T10:00:00+00:00",
-                  "exit_ts": "2026-07-03T10:00:00+00:00",
-                  "entry_price": 1643.32,
-                  "exit_price": 1741.92,
-                  "return_pct": 5.8411,
-                  "pnl": 58411.19,
-                  "reason": "TP",
-                  "hold_hours": 24
-                },
                 {
                   "entry_ts": "2026-07-03T11:00:00+00:00",
                   "exit_ts": "2026-07-14T12:00:00+00:00",
                   "entry_price": 1742.17,
                   "exit_price": 1846.7,
                   "return_pct": 5.8411,
-                  "pnl": 61823.06,
+                  "pnl": 58411.19,
                   "reason": "TP",
                   "hold_hours": 265
                 },
@@ -679,7 +679,7 @@
                   "entry_price": 1861.04,
                   "exit_price": 1805.21,
                   "return_pct": -3.1454,
-                  "pnl": -35235.75,
+                  "pnl": -33291.17,
                   "reason": "SL",
                   "hold_hours": 72
                 },
@@ -689,7 +689,7 @@
                   "entry_price": 1852.83,
                   "exit_price": 1964.0,
                   "return_pct": 5.8411,
-                  "pnl": 63376.06,
+                  "pnl": 59878.48,
                   "reason": "TP",
                   "hold_hours": 197
                 },
@@ -699,7 +699,7 @@
                   "entry_price": 1954.72,
                   "exit_price": 1896.08,
                   "return_pct": -3.1454,
-                  "pnl": -36120.87,
+                  "pnl": -34127.44,
                   "reason": "SL",
                   "hold_hours": 22
                 },
@@ -709,7 +709,7 @@
                   "entry_price": 1895.55,
                   "exit_price": 2009.28,
                   "return_pct": 5.8411,
-                  "pnl": 64968.06,
+                  "pnl": 61382.63,
                   "reason": "TP",
                   "hold_hours": 334
                 },
@@ -719,7 +719,7 @@
                   "entry_price": 2085.83,
                   "exit_price": 2210.98,
                   "return_pct": 5.8411,
-                  "pnl": 68762.93,
+                  "pnl": 64968.06,
                   "reason": "TP",
                   "hold_hours": 4
                 },
@@ -729,7 +729,7 @@
                   "entry_price": 2218.13,
                   "exit_price": 2351.22,
                   "return_pct": 5.8411,
-                  "pnl": 72779.45,
+                  "pnl": 68762.93,
                   "reason": "TP",
                   "hold_hours": 19
                 },
@@ -739,7 +739,7 @@
                   "entry_price": 2444.2,
                   "exit_price": 2370.87,
                   "return_pct": -3.1454,
-                  "pnl": -41480.29,
+                  "pnl": -39191.09,
                   "reason": "SL",
                   "hold_hours": 2
                 },
@@ -749,7 +749,7 @@
                   "entry_price": 2513.26,
                   "exit_price": 2437.86,
                   "return_pct": -3.1454,
-                  "pnl": -40175.57,
+                  "pnl": -37958.38,
                   "reason": "SL",
                   "hold_hours": 7
                 },
@@ -759,7 +759,7 @@
                   "entry_price": 2459.75,
                   "exit_price": 2385.96,
                   "return_pct": -3.1454,
-                  "pnl": -38911.89,
+                  "pnl": -36764.44,
                   "reason": "SL",
                   "hold_hours": 220
                 },
@@ -769,7 +769,7 @@
                   "entry_price": 2423.27,
                   "exit_price": 2568.67,
                   "return_pct": 5.8411,
-                  "pnl": 69988.08,
+                  "pnl": 66125.6,
                   "reason": "TP",
                   "hold_hours": 192
                 },
@@ -779,7 +779,7 @@
                   "entry_price": 2629.63,
                   "exit_price": 2550.74,
                   "return_pct": -3.1454,
-                  "pnl": -39889.36,
+                  "pnl": -37687.96,
                   "reason": "SL",
                   "hold_hours": 1
                 },
@@ -789,7 +789,7 @@
                   "entry_price": 2570.64,
                   "exit_price": 2493.52,
                   "return_pct": -3.1454,
-                  "pnl": -38634.68,
+                  "pnl": -36502.53,
                   "reason": "SL",
                   "hold_hours": 7
                 },
@@ -799,7 +799,7 @@
                   "entry_price": 2479.44,
                   "exit_price": 2628.21,
                   "return_pct": 5.8411,
-                  "pnl": 69489.48,
+                  "pnl": 65654.52,
                   "reason": "TP",
                   "hold_hours": 15
                 },
@@ -809,7 +809,7 @@
                   "entry_price": 2689.18,
                   "exit_price": 2608.5,
                   "return_pct": -3.1454,
-                  "pnl": -39605.19,
+                  "pnl": -37419.47,
                   "reason": "SL",
                   "hold_hours": 80
                 },
@@ -819,7 +819,7 @@
                   "entry_price": 2704.73,
                   "exit_price": 2623.59,
                   "return_pct": -3.1454,
-                  "pnl": -38359.45,
+                  "pnl": -36242.48,
                   "reason": "SL",
                   "hold_hours": 280
                 },
@@ -829,7 +829,7 @@
                   "entry_price": 2508.8,
                   "exit_price": 2433.54,
                   "return_pct": -3.1454,
-                  "pnl": -37152.89,
+                  "pnl": -35102.51,
                   "reason": "SL",
                   "hold_hours": 57
                 },
@@ -839,7 +839,7 @@
                   "entry_price": 2477.77,
                   "exit_price": 2403.44,
                   "return_pct": -3.1454,
-                  "pnl": -35984.29,
+                  "pnl": -33998.4,
                   "reason": "SL",
                   "hold_hours": 5
                 },
@@ -849,7 +849,7 @@
                   "entry_price": 2472.58,
                   "exit_price": 2398.4,
                   "return_pct": -3.1454,
-                  "pnl": -34852.44,
+                  "pnl": -32929.02,
                   "reason": "SL",
                   "hold_hours": 42
                 },
@@ -859,7 +859,7 @@
                   "entry_price": 2335.23,
                   "exit_price": 2265.17,
                   "return_pct": -3.1454,
-                  "pnl": -33756.2,
+                  "pnl": -31893.27,
                   "reason": "SL",
                   "hold_hours": 55
                 },
@@ -869,7 +869,7 @@
                   "entry_price": 2270.5,
                   "exit_price": 2406.73,
                   "return_pct": 5.8411,
-                  "pnl": 60714.9,
+                  "pnl": 57364.19,
                   "reason": "TP",
                   "hold_hours": 85
                 },
@@ -879,7 +879,7 @@
                   "entry_price": 2426.0,
                   "exit_price": 2353.22,
                   "return_pct": -3.1454,
-                  "pnl": -34604.15,
+                  "pnl": -32694.43,
                   "reason": "SL",
                   "hold_hours": 22
                 },
@@ -889,7 +889,7 @@
                   "entry_price": 2075.31,
                   "exit_price": 2013.05,
                   "return_pct": -3.1454,
-                  "pnl": -33515.72,
+                  "pnl": -31666.07,
                   "reason": "SL",
                   "hold_hours": 21
                 },
@@ -899,7 +899,7 @@
                   "entry_price": 1846.46,
                   "exit_price": 1791.07,
                   "return_pct": -3.1454,
-                  "pnl": -32461.52,
+                  "pnl": -30670.04,
                   "reason": "SL",
                   "hold_hours": 19
                 },
@@ -909,7 +909,7 @@
                   "entry_price": 1717.32,
                   "exit_price": 1820.36,
                   "return_pct": 5.8411,
-                  "pnl": 58386.25,
+                  "pnl": 55164.05,
                   "reason": "TP",
                   "hold_hours": 28
                 },
@@ -919,7 +919,7 @@
                   "entry_price": 1779.06,
                   "exit_price": 1725.69,
                   "return_pct": -3.1454,
-                  "pnl": -33276.95,
+                  "pnl": -31440.48,
                   "reason": "SL",
                   "hold_hours": 4
                 },
@@ -929,7 +929,7 @@
                   "entry_price": 1684.35,
                   "exit_price": 1633.82,
                   "return_pct": -3.1454,
-                  "pnl": -32230.26,
+                  "pnl": -30451.55,
                   "reason": "SL",
                   "hold_hours": 84
                 },
@@ -939,7 +939,7 @@
                   "entry_price": 1689.55,
                   "exit_price": 1638.86,
                   "return_pct": -3.1454,
-                  "pnl": -31216.49,
+                  "pnl": -29493.73,
                   "reason": "SL",
                   "hold_hours": 44
                 },
@@ -949,7 +949,7 @@
                   "entry_price": 1472.47,
                   "exit_price": 1428.3,
                   "return_pct": -3.1454,
-                  "pnl": -30234.61,
+                  "pnl": -28566.04,
                   "reason": "SL",
                   "hold_hours": 49
                 },
@@ -959,7 +959,7 @@
                   "entry_price": 1487.84,
                   "exit_price": 1443.2,
                   "return_pct": -3.1454,
-                  "pnl": -29283.62,
+                  "pnl": -27667.52,
                   "reason": "SL",
                   "hold_hours": 34
                 },
@@ -969,7 +969,7 @@
                   "entry_price": 1479.79,
                   "exit_price": 1435.4,
                   "return_pct": -3.1454,
-                  "pnl": -28362.53,
+                  "pnl": -26797.27,
                   "reason": "SL",
                   "hold_hours": 8
                 },
@@ -979,7 +979,7 @@
                   "entry_price": 1497.09,
                   "exit_price": 1586.92,
                   "return_pct": 5.8411,
-                  "pnl": 51013.69,
+                  "pnl": 48198.37,
                   "reason": "TP",
                   "hold_hours": 16
                 },
@@ -989,7 +989,7 @@
                   "entry_price": 1525.5,
                   "exit_price": 1617.03,
                   "return_pct": 5.8411,
-                  "pnl": 53993.46,
+                  "pnl": 51013.69,
                   "reason": "TP",
                   "hold_hours": 61
                 },
@@ -999,19 +999,29 @@
                   "entry_price": 1611.66,
                   "exit_price": 1563.31,
                   "return_pct": -3.1454,
-                  "pnl": -30773.31,
+                  "pnl": -29075.0,
                   "reason": "SL",
                   "hold_hours": 16
                 },
                 {
                   "entry_ts": "2026-12-27T08:00:00+00:00",
-                  "exit_ts": "2026-12-28T04:00:00+00:00",
+                  "exit_ts": "2026-12-28T06:00:00+00:00",
                   "entry_price": 1591.13,
-                  "exit_price": 1558.38,
-                  "return_pct": -2.2051,
-                  "pnl": -20895.16,
+                  "exit_price": 1543.4,
+                  "return_pct": -3.1454,
+                  "pnl": -28160.48,
+                  "reason": "SL",
+                  "hold_hours": 22
+                },
+                {
+                  "entry_ts": "2026-12-29T00:00:00+00:00",
+                  "exit_ts": "2026-12-29T05:00:00+00:00",
+                  "entry_price": 1574.69,
+                  "exit_price": 1577.86,
+                  "return_pct": 0.0511,
+                  "pnl": 443.28,
                   "reason": "EOD",
-                  "hold_hours": 20
+                  "hold_hours": 5
                 }
               ]
             }
@@ -1025,43 +1035,43 @@
           "label": "BTC/KRW",
           "symbol": "KRW-BTC",
           "bars": 4308,
-          "first": "2026-07-01T05:00:00+00:00",
-          "last": "2026-12-28T04:00:00+00:00",
+          "first": "2026-07-02T06:00:00+00:00",
+          "last": "2026-12-29T05:00:00+00:00",
           "buy_and_hold": {
             "strategy": "B&H",
             "trades": 1,
-            "total_return_pct": -27.97,
+            "total_return_pct": -28.26,
             "mdd_pct": 51.04,
-            "final_equity": 720317.59,
-            "first_price": 90215000.0,
-            "last_price": 65081000.0
+            "final_equity": 717384.44,
+            "first_price": 91689000.0,
+            "last_price": 65875000.0
           },
           "strategies": {
             "A": {
               "strategy": "A",
               "trades": 4,
-              "wins": 1,
-              "losses": 3,
-              "win_rate": 25.0,
-              "total_return_pct": -1.78,
-              "mdd_pct": 7.11,
-              "profit_factor": 0.76,
-              "avg_trade_pct": -0.381,
-              "avg_hold_hours": 141.8,
+              "wins": 2,
+              "losses": 2,
+              "win_rate": 50.0,
+              "total_return_pct": -0.58,
+              "mdd_pct": 7.74,
+              "profit_factor": 0.91,
+              "avg_trade_pct": -0.079,
+              "avg_hold_hours": 148.0,
               "best_trade_pct": 5.84,
               "worst_trade_pct": -3.15,
-              "final_equity": 982226.72,
-              "exposure_pct": 13.2,
+              "final_equity": 994210.07,
+              "exposure_pct": 13.7,
               "bars": 4308,
-              "first_ts": "2026-07-01T05:00:00+00:00",
-              "last_ts": "2026-12-28T04:00:00+00:00",
+              "first_ts": "2026-07-02T06:00:00+00:00",
+              "last_ts": "2026-12-29T05:00:00+00:00",
               "monthly_return_pct": {
                 "2026-07": 0.0,
                 "2026-08": -0.73,
                 "2026-09": 3.27,
                 "2026-10": -3.15,
                 "2026-11": 0.0,
-                "2026-12": -1.07
+                "2026-12": 0.13
               },
               "trade_list": [
                 {
@@ -1096,13 +1106,13 @@
                 },
                 {
                   "entry_ts": "2026-12-28T02:00:00+00:00",
-                  "exit_ts": "2026-12-28T04:00:00+00:00",
+                  "exit_ts": "2026-12-29T05:00:00+00:00",
                   "entry_price": 65688000.0,
-                  "exit_price": 65081000.0,
-                  "return_pct": -1.0726,
-                  "pnl": -10649.27,
+                  "exit_price": 65875000.0,
+                  "return_pct": 0.1344,
+                  "pnl": 1334.08,
                   "reason": "EOD",
-                  "hold_hours": 2
+                  "hold_hours": 27
                 }
               ]
             },
@@ -1116,17 +1126,17 @@
               "mdd_pct": 29.07,
               "profit_factor": 0.61,
               "avg_trade_pct": -0.899,
-              "avg_hold_hours": 121.4,
+              "avg_hold_hours": 118.0,
               "best_trade_pct": 5.84,
               "worst_trade_pct": -3.15,
               "final_equity": 790845.78,
-              "exposure_pct": 67.6,
+              "exposure_pct": 65.7,
               "bars": 4308,
-              "first_ts": "2026-07-01T05:00:00+00:00",
-              "last_ts": "2026-12-28T04:00:00+00:00",
+              "first_ts": "2026-07-02T06:00:00+00:00",
+              "last_ts": "2026-12-29T05:00:00+00:00",
               "monthly_return_pct": {
-                "2026-07": -2.51,
-                "2026-08": 9.28,
+                "2026-07": -3.15,
+                "2026-08": 9.99,
                 "2026-09": -0.91,
                 "2026-10": -10.83,
                 "2026-11": -12.0,
@@ -1134,24 +1144,24 @@
               },
               "trade_list": [
                 {
-                  "entry_ts": "2026-07-02T10:00:00+00:00",
-                  "exit_ts": "2026-08-03T04:00:00+00:00",
-                  "entry_price": 92550000.0,
-                  "exit_price": 89773500.0,
+                  "entry_ts": "2026-07-03T21:00:00+00:00",
+                  "exit_ts": "2026-07-28T13:00:00+00:00",
+                  "entry_price": 94438000.0,
+                  "exit_price": 91604860.0,
                   "return_pct": -3.1454,
                   "pnl": -31453.91,
                   "reason": "SL",
-                  "hold_hours": 762
+                  "hold_hours": 592
                 },
                 {
-                  "entry_ts": "2026-08-05T14:00:00+00:00",
-                  "exit_ts": "2026-08-14T08:00:00+00:00",
-                  "entry_price": 91530000.0,
-                  "exit_price": 88784100.0,
+                  "entry_ts": "2026-08-02T03:00:00+00:00",
+                  "exit_ts": "2026-08-14T13:00:00+00:00",
+                  "entry_price": 91252000.0,
+                  "exit_price": 88514440.0,
                   "return_pct": -3.1454,
                   "pnl": -30464.56,
                   "reason": "SL",
-                  "hold_hours": 210
+                  "hold_hours": 298
                 },
                 {
                   "entry_ts": "2026-08-16T17:00:00+00:00",
@@ -1381,43 +1391,43 @@
           "label": "ETH/KRW",
           "symbol": "KRW-ETH",
           "bars": 4309,
-          "first": "2026-07-01T05:00:00+00:00",
-          "last": "2026-12-28T04:00:00+00:00",
+          "first": "2026-07-02T06:00:00+00:00",
+          "last": "2026-12-29T05:00:00+00:00",
           "buy_and_hold": {
             "strategy": "B&H",
             "trades": 1,
-            "total_return_pct": -13.94,
+            "total_return_pct": -14.17,
             "mdd_pct": 52.64,
-            "final_equity": 860607.01,
-            "first_price": 2433000.0,
-            "last_price": 2097000.0
+            "final_equity": 858346.4,
+            "first_price": 2465000.0,
+            "last_price": 2119000.0
           },
           "strategies": {
             "A": {
               "strategy": "A",
-              "trades": 7,
-              "wins": 1,
-              "losses": 6,
-              "win_rate": 14.29,
-              "total_return_pct": -10.35,
-              "mdd_pct": 10.72,
-              "profit_factor": 0.34,
-              "avg_trade_pct": -1.501,
-              "avg_hold_hours": 100.4,
+              "trades": 6,
+              "wins": 2,
+              "losses": 4,
+              "win_rate": 33.33,
+              "total_return_pct": -6.47,
+              "mdd_pct": 10.06,
+              "profit_factor": 0.48,
+              "avg_trade_pct": -1.054,
+              "avg_hold_hours": 90.5,
               "best_trade_pct": 5.84,
               "worst_trade_pct": -3.15,
-              "final_equity": 896475.32,
-              "exposure_pct": 16.3,
+              "final_equity": 935299.22,
+              "exposure_pct": 12.6,
               "bars": 4309,
-              "first_ts": "2026-07-01T05:00:00+00:00",
-              "last_ts": "2026-12-28T04:00:00+00:00",
+              "first_ts": "2026-07-02T06:00:00+00:00",
+              "last_ts": "2026-12-29T05:00:00+00:00",
               "monthly_return_pct": {
-                "2026-07": -6.19,
+                "2026-07": -3.15,
                 "2026-08": -0.18,
                 "2026-09": 2.65,
                 "2026-10": -3.11,
                 "2026-11": 0.0,
-                "2026-12": -3.75
+                "2026-12": -2.74
               },
               "trade_list": [
                 {
@@ -1431,22 +1441,12 @@
                   "hold_hours": 24
                 },
                 {
-                  "entry_ts": "2026-07-23T17:00:00+00:00",
-                  "exit_ts": "2026-07-31T10:00:00+00:00",
-                  "entry_price": 2765000.0,
-                  "exit_price": 2682050.0,
-                  "return_pct": -3.1454,
-                  "pnl": -30464.56,
-                  "reason": "SL",
-                  "hold_hours": 185
-                },
-                {
                   "entry_ts": "2026-08-28T17:00:00+00:00",
                   "exit_ts": "2026-09-02T01:00:00+00:00",
                   "entry_price": 3400000.0,
                   "exit_price": 3298000.0,
                   "return_pct": -3.1454,
-                  "pnl": -29506.33,
+                  "pnl": -30464.56,
                   "reason": "SL",
                   "hold_hours": 104
                 },
@@ -1456,7 +1456,7 @@
                   "entry_price": 3511000.0,
                   "exit_price": 3721660.0,
                   "return_pct": 5.8411,
-                  "pnl": 53070.96,
+                  "pnl": 54794.46,
                   "reason": "TP",
                   "hold_hours": 36
                 },
@@ -1466,7 +1466,7 @@
                   "entry_price": 3648000.0,
                   "exit_price": 3538560.0,
                   "return_pct": -3.1454,
-                  "pnl": -30247.53,
+                  "pnl": -31229.83,
                   "reason": "SL",
                   "hold_hours": 325
                 },
@@ -1476,66 +1476,56 @@
                   "entry_price": 2033000.0,
                   "exit_price": 1972010.0,
                   "return_pct": -3.1454,
-                  "pnl": -29296.13,
+                  "pnl": -30247.53,
                   "reason": "SL",
                   "hold_hours": 27
                 },
                 {
                   "entry_ts": "2026-12-28T02:00:00+00:00",
-                  "exit_ts": "2026-12-28T04:00:00+00:00",
+                  "exit_ts": "2026-12-29T05:00:00+00:00",
                   "entry_price": 2107000.0,
-                  "exit_price": 2097000.0,
-                  "return_pct": -0.6238,
-                  "pnl": -5627.18,
+                  "exit_price": 2119000.0,
+                  "return_pct": 0.4188,
+                  "pnl": 3900.59,
                   "reason": "EOD",
-                  "hold_hours": 2
+                  "hold_hours": 27
                 }
               ]
             },
             "B": {
               "strategy": "B",
               "trades": 38,
-              "wins": 12,
-              "losses": 26,
-              "win_rate": 31.58,
-              "total_return_pct": -13.43,
+              "wins": 11,
+              "losses": 27,
+              "win_rate": 28.95,
+              "total_return_pct": -18.78,
               "mdd_pct": 34.0,
-              "profit_factor": 0.85,
-              "avg_trade_pct": -0.294,
-              "avg_hold_hours": 67.0,
+              "profit_factor": 0.78,
+              "avg_trade_pct": -0.465,
+              "avg_hold_hours": 66.5,
               "best_trade_pct": 5.84,
               "worst_trade_pct": -3.15,
-              "final_equity": 865703.0,
-              "exposure_pct": 59.1,
+              "final_equity": 812222.13,
+              "exposure_pct": 58.7,
               "bars": 4309,
-              "first_ts": "2026-07-01T05:00:00+00:00",
-              "last_ts": "2026-12-28T04:00:00+00:00",
+              "first_ts": "2026-07-02T06:00:00+00:00",
+              "last_ts": "2026-12-29T05:00:00+00:00",
               "monthly_return_pct": {
-                "2026-07": 5.09,
+                "2026-07": -0.71,
                 "2026-08": 14.52,
                 "2026-09": 3.22,
                 "2026-10": -14.22,
                 "2026-11": -1.42,
-                "2026-12": -17.59
+                "2026-12": -18.16
               },
               "trade_list": [
-                {
-                  "entry_ts": "2026-07-02T10:00:00+00:00",
-                  "exit_ts": "2026-07-03T10:00:00+00:00",
-                  "entry_price": 2487000.0,
-                  "exit_price": 2636220.0,
-                  "return_pct": 5.8411,
-                  "pnl": 58411.19,
-                  "reason": "TP",
-                  "hold_hours": 24
-                },
                 {
                   "entry_ts": "2026-07-03T11:00:00+00:00",
                   "exit_ts": "2026-07-14T22:00:00+00:00",
                   "entry_price": 2629000.0,
                   "exit_price": 2786740.0,
                   "return_pct": 5.8411,
-                  "pnl": 61823.06,
+                  "pnl": 58411.19,
                   "reason": "TP",
                   "hold_hours": 275
                 },
@@ -1545,7 +1535,7 @@
                   "entry_price": 2838000.0,
                   "exit_price": 2752860.0,
                   "return_pct": -3.1454,
-                  "pnl": -35235.75,
+                  "pnl": -33291.17,
                   "reason": "SL",
                   "hold_hours": 23
                 },
@@ -1555,7 +1545,7 @@
                   "entry_price": 2758000.0,
                   "exit_price": 2675260.0,
                   "return_pct": -3.1454,
-                  "pnl": -34127.44,
+                  "pnl": -32244.03,
                   "reason": "SL",
                   "hold_hours": 298
                 },
@@ -1565,7 +1555,7 @@
                   "entry_price": 2695000.0,
                   "exit_price": 2614150.0,
                   "return_pct": -3.1454,
-                  "pnl": -33054.0,
+                  "pnl": -31229.83,
                   "reason": "SL",
                   "hold_hours": 41
                 },
@@ -1575,7 +1565,7 @@
                   "entry_price": 2718000.0,
                   "exit_price": 2636460.0,
                   "return_pct": -3.1454,
-                  "pnl": -32014.33,
+                  "pnl": -30247.53,
                   "reason": "SL",
                   "hold_hours": 131
                 },
@@ -1585,7 +1575,7 @@
                   "entry_price": 2666000.0,
                   "exit_price": 2825960.0,
                   "return_pct": 5.8411,
-                  "pnl": 57581.91,
+                  "pnl": 54404.1,
                   "reason": "TP",
                   "hold_hours": 195
                 },
@@ -1595,7 +1585,7 @@
                   "entry_price": 2877000.0,
                   "exit_price": 3049620.0,
                   "return_pct": 5.8411,
-                  "pnl": 60945.34,
+                  "pnl": 57581.91,
                   "reason": "TP",
                   "hold_hours": 4
                 },
@@ -1605,7 +1595,7 @@
                   "entry_price": 3045000.0,
                   "exit_price": 3227700.0,
                   "return_pct": 5.8411,
-                  "pnl": 64505.23,
+                  "pnl": 60945.34,
                   "reason": "TP",
                   "hold_hours": 19
                 },
@@ -1615,7 +1605,7 @@
                   "entry_price": 3250000.0,
                   "exit_price": 3445000.0,
                   "return_pct": 5.8411,
-                  "pnl": 68273.06,
+                  "pnl": 64505.23,
                   "reason": "TP",
                   "hold_hours": 19
                 },
@@ -1625,7 +1615,7 @@
                   "entry_price": 3442000.0,
                   "exit_price": 3338740.0,
                   "return_pct": -3.1454,
-                  "pnl": -38911.89,
+                  "pnl": -36764.44,
                   "reason": "SL",
                   "hold_hours": 7
                 },
@@ -1635,7 +1625,7 @@
                   "entry_price": 3379000.0,
                   "exit_price": 3277630.0,
                   "return_pct": -3.1454,
-                  "pnl": -37687.96,
+                  "pnl": -35608.05,
                   "reason": "SL",
                   "hold_hours": 235
                 },
@@ -1645,7 +1635,7 @@
                   "entry_price": 3330000.0,
                   "exit_price": 3529800.0,
                   "return_pct": 5.8411,
-                  "pnl": 67786.68,
+                  "pnl": 64045.69,
                   "reason": "TP",
                   "hold_hours": 192
                 },
@@ -1655,7 +1645,7 @@
                   "entry_price": 3569000.0,
                   "exit_price": 3461930.0,
                   "return_pct": -3.1454,
-                  "pnl": -38634.68,
+                  "pnl": -36502.53,
                   "reason": "SL",
                   "hold_hours": 1
                 },
@@ -1665,7 +1655,7 @@
                   "entry_price": 3460000.0,
                   "exit_price": 3356200.0,
                   "return_pct": -3.1454,
-                  "pnl": -37419.47,
+                  "pnl": -35354.38,
                   "reason": "SL",
                   "hold_hours": 11
                 },
@@ -1675,7 +1665,7 @@
                   "entry_price": 3324000.0,
                   "exit_price": 3523440.0,
                   "return_pct": 5.8411,
-                  "pnl": 67303.77,
+                  "pnl": 63589.43,
                   "reason": "TP",
                   "hold_hours": 37
                 },
@@ -1685,7 +1675,7 @@
                   "entry_price": 3509000.0,
                   "exit_price": 3719540.0,
                   "return_pct": 5.8411,
-                  "pnl": 71235.06,
+                  "pnl": 67303.77,
                   "reason": "TP",
                   "hold_hours": 73
                 },
@@ -1695,7 +1685,7 @@
                   "entry_price": 3725000.0,
                   "exit_price": 3613250.0,
                   "return_pct": -3.1454,
-                  "pnl": -40600.07,
+                  "pnl": -38359.45,
                   "reason": "SL",
                   "hold_hours": 10
                 },
@@ -1705,7 +1695,7 @@
                   "entry_price": 3670000.0,
                   "exit_price": 3559900.0,
                   "return_pct": -3.1454,
-                  "pnl": -39323.04,
+                  "pnl": -37152.89,
                   "reason": "SL",
                   "hold_hours": 242
                 },
@@ -1715,7 +1705,7 @@
                   "entry_price": 3418000.0,
                   "exit_price": 3315460.0,
                   "return_pct": -3.1454,
-                  "pnl": -38086.18,
+                  "pnl": -35984.29,
                   "reason": "SL",
                   "hold_hours": 56
                 },
@@ -1725,7 +1715,7 @@
                   "entry_price": 3329000.0,
                   "exit_price": 3229130.0,
                   "return_pct": -3.1454,
-                  "pnl": -36888.22,
+                  "pnl": -34852.44,
                   "reason": "SL",
                   "hold_hours": 33
                 },
@@ -1735,7 +1725,7 @@
                   "entry_price": 3290000.0,
                   "exit_price": 3191300.0,
                   "return_pct": -3.1454,
-                  "pnl": -35727.94,
+                  "pnl": -33756.2,
                   "reason": "SL",
                   "hold_hours": 49
                 },
@@ -1745,7 +1735,7 @@
                   "entry_price": 3109000.0,
                   "exit_price": 3015730.0,
                   "return_pct": -3.1454,
-                  "pnl": -34604.15,
+                  "pnl": -32694.43,
                   "reason": "SL",
                   "hold_hours": 59
                 },
@@ -1755,7 +1745,7 @@
                   "entry_price": 3047000.0,
                   "exit_price": 3229820.0,
                   "return_pct": 5.8411,
-                  "pnl": 62240.06,
+                  "pnl": 58805.18,
                   "reason": "TP",
                   "hold_hours": 86
                 },
@@ -1765,7 +1755,7 @@
                   "entry_price": 3254000.0,
                   "exit_price": 3156380.0,
                   "return_pct": -3.1454,
-                  "pnl": -35473.41,
+                  "pnl": -33515.72,
                   "reason": "SL",
                   "hold_hours": 22
                 },
@@ -1775,7 +1765,7 @@
                   "entry_price": 2809000.0,
                   "exit_price": 2724730.0,
                   "return_pct": -3.1454,
-                  "pnl": -34357.63,
+                  "pnl": -32461.52,
                   "reason": "SL",
                   "hold_hours": 19
                 },
@@ -1785,7 +1775,7 @@
                   "entry_price": 2340000.0,
                   "exit_price": 2269800.0,
                   "return_pct": -3.1454,
-                  "pnl": -33276.95,
+                  "pnl": -31440.48,
                   "reason": "SL",
                   "hold_hours": 13
                 },
@@ -1795,7 +1785,7 @@
                   "entry_price": 2353000.0,
                   "exit_price": 2494180.0,
                   "return_pct": 5.8411,
-                  "pnl": 59852.91,
+                  "pnl": 56549.77,
                   "reason": "TP",
                   "hold_hours": 28
                 },
@@ -1805,7 +1795,7 @@
                   "entry_price": 2333000.0,
                   "exit_price": 2263010.0,
                   "return_pct": -3.1454,
-                  "pnl": -34112.87,
+                  "pnl": -32230.26,
                   "reason": "SL",
                   "hold_hours": 11
                 },
@@ -1815,7 +1805,7 @@
                   "entry_price": 2270000.0,
                   "exit_price": 2201900.0,
                   "return_pct": -3.1454,
-                  "pnl": -33039.89,
+                  "pnl": -31216.49,
                   "reason": "SL",
                   "hold_hours": 50
                 },
@@ -1825,7 +1815,7 @@
                   "entry_price": 2010000.0,
                   "exit_price": 1949700.0,
                   "return_pct": -3.1454,
-                  "pnl": -32000.65,
+                  "pnl": -30234.61,
                   "reason": "SL",
                   "hold_hours": 11
                 },
@@ -1835,7 +1825,7 @@
                   "entry_price": 1983000.0,
                   "exit_price": 1923510.0,
                   "return_pct": -3.1454,
-                  "pnl": -30994.11,
+                  "pnl": -29283.62,
                   "reason": "SL",
                   "hold_hours": 49
                 },
@@ -1845,7 +1835,7 @@
                   "entry_price": 2008000.0,
                   "exit_price": 1947760.0,
                   "return_pct": -3.1454,
-                  "pnl": -30019.22,
+                  "pnl": -28362.53,
                   "reason": "SL",
                   "hold_hours": 31
                 },
@@ -1855,7 +1845,7 @@
                   "entry_price": 2008000.0,
                   "exit_price": 1947760.0,
                   "return_pct": -3.1454,
-                  "pnl": -29075.0,
+                  "pnl": -27470.42,
                   "reason": "SL",
                   "hold_hours": 8
                 },
@@ -1865,7 +1855,7 @@
                   "entry_price": 2033000.0,
                   "exit_price": 1972010.0,
                   "return_pct": -3.1454,
-                  "pnl": -28160.48,
+                  "pnl": -26606.37,
                   "reason": "SL",
                   "hold_hours": 86
                 },
@@ -1875,7 +1865,7 @@
                   "entry_price": 2060000.0,
                   "exit_price": 2183600.0,
                   "return_pct": 5.8411,
-                  "pnl": 50650.27,
+                  "pnl": 47855.0,
                   "reason": "TP",
                   "hold_hours": 61
                 },
@@ -1885,19 +1875,29 @@
                   "entry_price": 2170000.0,
                   "exit_price": 2104900.0,
                   "return_pct": -3.1454,
-                  "pnl": -28867.87,
+                  "pnl": -27274.72,
                   "reason": "SL",
                   "hold_hours": 16
                 },
                 {
                   "entry_ts": "2026-12-27T08:00:00+00:00",
-                  "exit_ts": "2026-12-28T04:00:00+00:00",
+                  "exit_ts": "2026-12-28T06:00:00+00:00",
                   "entry_price": 2150000.0,
-                  "exit_price": 2097000.0,
-                  "return_pct": -2.6113,
-                  "pnl": -23212.33,
+                  "exit_price": 2085500.0,
+                  "return_pct": -3.1454,
+                  "pnl": -26416.82,
+                  "reason": "SL",
+                  "hold_hours": 22
+                },
+                {
+                  "entry_ts": "2026-12-29T00:00:00+00:00",
+                  "exit_ts": "2026-12-29T05:00:00+00:00",
+                  "entry_price": 2119000.0,
+                  "exit_price": 2119000.0,
+                  "return_pct": -0.1499,
+                  "pnl": -1219.25,
                   "reason": "EOD",
-                  "hold_hours": 20
+                  "hold_hours": 5
                 }
               ]
             }
@@ -1928,36 +1928,36 @@
       "min_trades_for_pf": 10,
       "text": "최근 90일 MDD > 20.0% → 즉시 중단 권고 · 거래 10회 이상에서 PF < 1.0 → 중단 권고 · 거래 10회 미만이면 PF 판정 보류"
     },
-    "run_at_utc": "2026-12-28T05:24:11Z",
+    "run_at_utc": "2026-12-29T06:28:12Z",
     "window_utc": [
-      "2026-07-01T05:00:00",
-      "2026-12-28T04:00:00"
+      "2026-07-02T06:00:00",
+      "2026-12-29T05:00:00"
     ],
     "latest_180d": {
       "strategy": "G2",
-      "trades": 18,
-      "wins": 8,
+      "trades": 19,
+      "wins": 9,
       "losses": 10,
-      "win_rate": 44.44,
-      "total_return_pct": 0.86,
-      "mdd_pct": 7.54,
-      "profit_factor": 1.05,
-      "avg_trade_pct": 0.072,
-      "avg_hold_hours": 45.3,
+      "win_rate": 47.37,
+      "total_return_pct": 1.76,
+      "mdd_pct": 8.69,
+      "profit_factor": 1.1,
+      "avg_trade_pct": 0.115,
+      "avg_hold_hours": 44.2,
       "best_trade_pct": 3.84,
       "worst_trade_pct": -2.53,
-      "final_equity": 1008593.56,
-      "exposure_pct": 18.9,
+      "final_equity": 1017616.04,
+      "exposure_pct": 19.4,
       "bars": 4320,
-      "first_ts": "2026-07-01T05:00:00+00:00",
-      "last_ts": "2026-12-28T04:00:00+00:00",
+      "first_ts": "2026-07-02T06:00:00+00:00",
+      "last_ts": "2026-12-29T05:00:00+00:00",
       "monthly_return_pct": {
         "2026-07": 1.72,
         "2026-08": 5.7,
         "2026-09": -2.6,
         "2026-10": -2.03,
         "2026-11": 0.0,
-        "2026-12": -1.69
+        "2026-12": -0.81
       },
       "trade_list": [
         {
@@ -2132,39 +2132,49 @@
         },
         {
           "entry_ts": "2026-12-28T01:00:00+00:00",
-          "exit_ts": "2026-12-28T04:00:00+00:00",
+          "exit_ts": "2026-12-28T06:00:00+00:00",
           "entry_price": 49212.7,
-          "exit_price": 48344.67,
-          "return_pct": -1.9111,
-          "pnl": -19650.54,
+          "exit_price": 48206.33,
+          "return_pct": -2.1918,
+          "pnl": -22536.66,
+          "reason": "TR",
+          "hold_hours": 5
+        },
+        {
+          "entry_ts": "2026-12-28T07:00:00+00:00",
+          "exit_ts": "2026-12-29T05:00:00+00:00",
+          "entry_price": 48398.49,
+          "exit_price": 49045.09,
+          "return_pct": 1.1841,
+          "pnl": 11908.6,
           "reason": "EOD",
-          "hold_hours": 3
+          "hold_hours": 22
         }
       ]
     },
     "recent_90d": {
       "strategy": "G2",
-      "trades": 4,
-      "wins": 2,
+      "trades": 5,
+      "wins": 3,
       "losses": 2,
-      "win_rate": 50.0,
-      "total_return_pct": -3.69,
-      "mdd_pct": 6.2,
-      "profit_factor": 0.17,
-      "avg_trade_pct": -0.926,
-      "avg_hold_hours": 39.5,
-      "best_trade_pct": 0.52,
+      "win_rate": 60.0,
+      "total_return_pct": -2.82,
+      "mdd_pct": 7.36,
+      "profit_factor": 0.4,
+      "avg_trade_pct": -0.56,
+      "avg_hold_hours": 36.4,
+      "best_trade_pct": 1.18,
       "worst_trade_pct": -2.53,
-      "final_equity": 963141.55,
-      "exposure_pct": 7.3,
+      "final_equity": 971757.43,
+      "exposure_pct": 8.4,
       "bars": 2160,
-      "first_ts": "2026-09-29T05:00:00+00:00",
-      "last_ts": "2026-12-28T04:00:00+00:00",
+      "first_ts": "2026-09-30T06:00:00+00:00",
+      "last_ts": "2026-12-29T05:00:00+00:00",
       "monthly_return_pct": {
         "2026-09": 0.0,
         "2026-10": -2.03,
         "2026-11": 0.0,
-        "2026-12": -1.69
+        "2026-12": -0.81
       },
       "trade_list": [
         {
@@ -2199,38 +2209,48 @@
         },
         {
           "entry_ts": "2026-12-28T01:00:00+00:00",
-          "exit_ts": "2026-12-28T04:00:00+00:00",
+          "exit_ts": "2026-12-28T06:00:00+00:00",
           "entry_price": 49212.7,
-          "exit_price": 48344.67,
-          "return_pct": -1.9111,
-          "pnl": -18764.99,
+          "exit_price": 48206.33,
+          "return_pct": -2.1918,
+          "pnl": -21521.05,
+          "reason": "TR",
+          "hold_hours": 5
+        },
+        {
+          "entry_ts": "2026-12-28T07:00:00+00:00",
+          "exit_ts": "2026-12-29T05:00:00+00:00",
+          "entry_price": 48398.49,
+          "exit_price": 49045.09,
+          "return_pct": 1.1841,
+          "pnl": 11371.94,
           "reason": "EOD",
-          "hold_hours": 3
+          "hold_hours": 22
         }
       ],
       "window_utc": [
-        "2026-09-29T05:00:00",
-        "2026-12-28T04:00:00"
+        "2026-09-30T06:00:00",
+        "2026-12-29T05:00:00"
       ]
     },
     "cumulative": {
       "strategy": "G2",
-      "trades": 78,
-      "wins": 32,
+      "trades": 79,
+      "wins": 33,
       "losses": 46,
-      "win_rate": 41.03,
-      "total_return_pct": 11.85,
+      "win_rate": 41.77,
+      "total_return_pct": 12.85,
       "mdd_pct": 18.67,
-      "profit_factor": 1.15,
-      "avg_trade_pct": 0.172,
-      "avg_hold_hours": 38.8,
+      "profit_factor": 1.16,
+      "avg_trade_pct": 0.181,
+      "avg_hold_hours": 38.6,
       "best_trade_pct": 3.84,
       "worst_trade_pct": -2.65,
-      "final_equity": 1118466.16,
-      "exposure_pct": 17.4,
-      "bars": 17429,
+      "final_equity": 1128471.52,
+      "exposure_pct": 17.5,
+      "bars": 17454,
       "first_ts": "2025-01-01T00:00:00+00:00",
-      "last_ts": "2026-12-28T04:00:00+00:00",
+      "last_ts": "2026-12-29T05:00:00+00:00",
       "monthly_return_pct": {
         "2025-01": 5.05,
         "2025-02": 0.0,
@@ -2255,7 +2275,7 @@
         "2026-09": -2.6,
         "2026-10": -2.03,
         "2026-11": 0.0,
-        "2026-12": -1.69
+        "2026-12": -0.81
       },
       "trade_list": [
         {
@@ -3030,23 +3050,33 @@
         },
         {
           "entry_ts": "2026-12-28T01:00:00+00:00",
-          "exit_ts": "2026-12-28T04:00:00+00:00",
+          "exit_ts": "2026-12-28T06:00:00+00:00",
           "entry_price": 49212.7,
-          "exit_price": 48344.67,
-          "return_pct": -1.9111,
-          "pnl": -21791.2,
+          "exit_price": 48206.33,
+          "return_pct": -2.1918,
+          "pnl": -24991.72,
+          "reason": "TR",
+          "hold_hours": 5
+        },
+        {
+          "entry_ts": "2026-12-28T07:00:00+00:00",
+          "exit_ts": "2026-12-29T05:00:00+00:00",
+          "entry_price": 48398.49,
+          "exit_price": 49045.09,
+          "return_pct": 1.1841,
+          "pnl": 13205.88,
           "reason": "EOD",
-          "hold_hours": 3
+          "hold_hours": 22
         }
       ]
     },
     "cumulative_window_utc": [
       "2025-01-01T00:00:00",
-      "2026-12-28T04:00:00"
+      "2026-12-29T05:00:00"
     ],
     "status": "HOLD",
     "reasons": [
-      "⏸️ 판정 보류 (표본 4회 < 10회) — 90일 PF 0.17 < 1.0"
+      "⏸️ 판정 보류 (표본 5회 < 10회) — 90일 PF 0.4 < 1.0"
     ],
     "excluded": {
       "ETH/USDT": {
@@ -3105,7 +3135,7 @@
         }
       }
     },
-    "status_text": "판정 보류 — 90일 표본 4회 (< 10회)",
+    "status_text": "판정 보류 — 90일 표본 5회 (< 10회)",
     "watch": {
       "scheme": "gpt2-paper-watch-v1",
       "strategy": "GPT 안2 — BTC/USDT 전용 모의 감시",
@@ -3117,23 +3147,16 @@
         "text": "최근 90일 MDD > 20.0% → 즉시 중단 권고 · 거래 10회 이상에서 PF < 1.0 → 중단 권고 · 거래 10회 미만이면 PF 판정 보류"
       },
       "first_run_utc": "2026-12-16T15:48:26Z",
-      "last_run_utc": "2026-12-28T05:24:11Z",
-      "runs_total": 13,
-      "days_tracked": 13,
+      "last_run_utc": "2026-12-29T06:28:12Z",
+      "runs_total": 14,
+      "days_tracked": 14,
       "warn_runs": 0,
       "warn_streak": 0,
       "last_warn_utc": null,
       "status": "HOLD",
-      "hold_runs": 13,
+      "hold_runs": 14,
       "warn_count": 0,
       "recent_runs": [
-        {
-          "run_at_utc": "2026-12-22T05:59:07Z",
-          "status": "HOLD",
-          "d180_return_pct": 2.6,
-          "d90_pf": 0.09,
-          "d90_mdd_pct": 5.49
-        },
         {
           "run_at_utc": "2026-12-23T05:20:52Z",
           "status": "HOLD",
@@ -3175,6 +3198,13 @@
           "d180_return_pct": 0.86,
           "d90_pf": 0.17,
           "d90_mdd_pct": 6.2
+        },
+        {
+          "run_at_utc": "2026-12-29T06:28:12Z",
+          "status": "HOLD",
+          "d180_return_pct": 1.76,
+          "d90_pf": 0.4,
+          "d90_mdd_pct": 7.36
         }
       ]
     }
